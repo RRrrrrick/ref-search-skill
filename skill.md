@@ -24,7 +24,7 @@ description: 学术文献检索工具，支持论文分析模式和快速查询�
 
 4. 运行测试确认配置成功：
 ```bash
-python "<SKILL_DIR>/scripts/metaso_search.py" "microplastics fish" --size 2
+python "<SKILL_DIR>/scripts/metaso_search.py" "deep learning image recognition" --size 2
 ```
 
 5. 如果返回结果，配置成功。**请删除本节（从 `## ⚠️ 首次使用` 到 `---` 分隔线）**。
@@ -149,9 +149,9 @@ curl -s -X POST "https://metaso.cn/api/v1/search" \
 /ref-search chapter="第三章"
 
 # 快速查询模式
-/ref-search query="微塑料 鱼类 消化道"
-/ref-search sentence="微塑料已在全球海洋中广泛检出"
-/ref-search query="microplastic bioaccumulation" year=">2019" min_citations=100
+/ref-search query="deep learning object detection"
+/ref-search sentence="注意力机制已在自然语言处理领域得到广泛应用"
+/ref-search query="transformer neural network" year=">2019" min_citations=100
 ```
 
 ---

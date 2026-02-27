@@ -5,7 +5,7 @@
 ```markdown
 【快速检索结果】
 
-检索词：microplastic fish distribution
+检索词：deep learning image classification
 检索时间：2024-xx-xx xx:xx
 结果数量：10 篇
 
@@ -14,22 +14,22 @@
 ## 推荐文献（按相关性+被引排序）
 
 ### 1. ⭐⭐⭐ 强烈推荐
-**标题**：Microplastics in fish: A global assessment
-**作者**：Zhang et al.
+**标题**：A Survey on Deep Learning for Image Classification
+**作者**：Li et al.
 **年份**：2021
-**期刊**：Environmental Science & Technology
+**期刊**：IEEE Transactions on Neural Networks
 **被引**：256 次
-**DOI**：https://doi.org/10.1021/acs.est.xxxxx
+**DOI**：https://doi.org/10.1109/tnnls.xxxxx
 
 **摘要**：
-> This review provides a comprehensive assessment of microplastic contamination in fish species worldwide...
+> This review provides a comprehensive survey of deep learning methods for image classification tasks...
 
 **与论据的相关性说明**：
 > 【论据】待引用的用户论据...
 > 【相关性】说明该文献如何支持这个论据。
 
 **引用格式**（GB/T 7714）：
-> Zhang Y, Wang X, Li J, et al. Microplastics in fish: A global assessment[J]. Environmental Science & Technology, 2021, 55(12): 8082-8095.
+> Zhang Y, Wang X, Li J, et al. A Survey on Deep Learning for Image Classification[J]. IEEE Transactions on Neural Networks, 2021, 32(12): 8082-8095.
 
 ---
 
@@ -46,8 +46,8 @@
 5. **适用性**：解释为什么这篇文献特别适合引用在这个位置
 
 **示例**：
-> 【论据】："与天然水体相比，养殖水体中的PAEs浓度通常较高"
-> 【相关性】：Zhang et al. (2021) 的研究直接证实了这一论断，他们对淡水养殖池塘的调查发现，养殖水体中PAEs浓度是天然湖泊的2-5倍。研究指出，集约化水产养殖中广泛使用的塑料薄膜、饲料包装材料和养殖设施是PAEs的主要来源。
+> 【论据】："与传统CNN相比，Transformer架构在大规模数据集上的表现通常更优"
+> 【相关性】：Li et al. (2021) 的研究直接证实了这一论断，他们在ImageNet基准测试中发现，Vision Transformer的准确率比ResNet高出2-4个百分点。研究指出，自注意力机制能够捕获全局特征依赖关系，是性能提升的主要原因。
 
 ## 快速复制区格式
 
