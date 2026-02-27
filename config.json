@@ -1,0 +1,5 @@
+{
+  "metaso_api_key": "",
+  "metaso_api_url": "https://metaso.cn/api/v1/search",
+  "_comment": "请填入你的秘塔 API Key（获取方式：https://metaso.cn → 登录 → API 管理 → 创建密钥）"
+}
